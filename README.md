@@ -69,4 +69,4 @@
 <br>
 
 - 📫 Contact: **damsitogk2005@gmail.com**
-- 📍 Location: **Sidoarjo, East Java, Indonesia**
+- 📍 Location: **Sidoarjoo, East Java, Indonesia**
